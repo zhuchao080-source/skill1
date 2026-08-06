@@ -1,0 +1,65 @@
+{
+  "skill": "zhuchao-ecommerce-detail",
+  "cases": [
+    {
+      "id": "new-taobao-detail",
+      "prompt": "根据我上传的充电器六视图生成一套淘宝8屏详情页，先给蓝图。",
+      "should_trigger": true
+    },
+    {
+      "id": "fresh-project-reset",
+      "prompt": "生成新的详情页，这次产品是桌面风扇，不要沿用上一个耳机项目。",
+      "should_trigger": true
+    },
+    {
+      "id": "jd-audit",
+      "prompt": "审核这套京东详情长图，重点检查产品接口、参数事实和上下屏衔接。",
+      "should_trigger": true
+    },
+    {
+      "id": "amazon-gallery-route",
+      "prompt": "把现有中文详情页拆成 Amazon 主图、辅图和 A+ 模块方案。",
+      "should_trigger": true
+    },
+    {
+      "id": "sku-extension",
+      "prompt": "基于已确认的黑白两色产品做白底图、SKU图和详情页关联图集。",
+      "should_trigger": true
+    },
+    {
+      "id": "ip-reference",
+      "prompt": "这张卡通联名图只作为色彩和氛围参考，帮我规划产品详情页。",
+      "should_trigger": true
+    },
+    {
+      "id": "simple-background-removal",
+      "prompt": "只把这张产品照片抠成透明背景，不需要详情页。",
+      "should_trigger": false
+    },
+    {
+      "id": "logo-design",
+      "prompt": "给我的咖啡店设计一个新logo。",
+      "should_trigger": false
+    },
+    {
+      "id": "saas-landing-page",
+      "prompt": "为一个AI代码助手做响应式SaaS官网。",
+      "should_trigger": false
+    },
+    {
+      "id": "single-social-poster",
+      "prompt": "做一张小红书节日海报，不涉及商品详情页。",
+      "should_trigger": false
+    },
+    {
+      "id": "product-description-only",
+      "prompt": "把这段商品介绍润色成100字，不需要图片或页面规划。",
+      "should_trigger": false
+    },
+    {
+      "id": "spreadsheet-analysis",
+      "prompt": "分析这个销量表并做透视表。",
+      "should_trigger": false
+    }
+  ]
+}

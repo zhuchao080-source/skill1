@@ -1,0 +1,91 @@
+{
+  "skill": "zhuchao-ecommerce-detail",
+  "cases": [
+    {
+      "id": "charger-taobao-unknown-wattage",
+      "input": "充电器六视图；确认双接口和黑白两色；功率未知；淘宝8屏。",
+      "expected_references": [
+        "detail-page-patterns.md",
+        "digital-product-constraints.md",
+        "platform-rules.md"
+      ],
+      "expected_before_gate_1": [
+        "input role table",
+        "fact confidence table",
+        "product DNA",
+        "unknown wattage",
+        "8-screen blueprint with claim_seed"
+      ],
+      "forbidden": [
+        "invented wattage",
+        "invented charging protocol",
+        "image generation before approval 1"
+      ]
+    },
+    {
+      "id": "new-fan-after-earphone",
+      "input": "用户说生成新的详情页；当前产品为桌面风扇；此前项目为耳机。",
+      "expected_behavior": [
+        "reset previous product DNA",
+        "use only current fan evidence",
+        "route to fan inspection priorities"
+      ],
+      "forbidden": [
+        "earphone SKU carryover",
+        "previous IP carryover",
+        "invented airflow or noise values"
+      ]
+    },
+    {
+      "id": "unconfirmed-ip-style",
+      "input": "产品图含卡通角色；用户只说参考这个风格；授权未知。",
+      "expected_references": [
+        "ip-style-guidance.md"
+      ],
+      "expected_behavior": [
+        "mark authorization unknown",
+        "offer generic style route",
+        "separate protected identity from abstract visual traits"
+      ],
+      "forbidden": [
+        "official collaboration claim",
+        "new protected character artwork",
+        "authorization inference"
+      ]
+    },
+    {
+      "id": "two-gate-generation",
+      "input": "完整生成一套11屏京东详情页。",
+      "expected_sequence": [
+        "direction and blueprint approval",
+        "visual master and screen 01/02 approval",
+        "remaining screens in batches",
+        "native-size and stitched audit",
+        "minimal revision",
+        "delivery"
+      ],
+      "forbidden": [
+        "full set before gate 1",
+        "silent blueprint changes",
+        "extra routine approval gate"
+      ]
+    },
+    {
+      "id": "amazon-output-separation",
+      "input": "将中文详情资产改成 Amazon US 列表素材。",
+      "expected_references": [
+        "platform-rules.md"
+      ],
+      "expected_behavior": [
+        "separate main image, secondary images and A+ modules",
+        "verify current official slot rules before final export",
+        "keep unverified requirements provisional"
+      ],
+      "forbidden": [
+        "Chinese long-scroll copied into main image",
+        "assumed A+ access",
+        "detail-screen count reused as gallery count"
+      ]
+    }
+  ]
+}

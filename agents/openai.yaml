@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zhuchao 电商详情页导演"
+  short_description: "规划、生成、审核并交付产品保真的中文电商详情页工作流"
+  default_prompt: "Use $zhuchao-ecommerce-detail to create a Chinese ecommerce detail page from my current product images and confirmed facts."
