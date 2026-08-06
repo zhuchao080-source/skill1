@@ -1,4 +1,0 @@
-interface:
-  display_name: "Zhuchao Shenghuodianqi"
-  short_description: "Plan and generate 9:16 detail pages for lifestyle appliances."
-  default_prompt: "生成新的生活电器详情"
